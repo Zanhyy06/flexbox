@@ -1,0 +1,186 @@
+
+
+<!-- index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ejemplos de Flexbox — Contenedores e Ítems</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Guía práctica: propiedades de Flexbox</h1>
+    <p>Cada sección muestra una propiedad del contenedor o de los items con sus valores comunes. Cada caja es un cuadrado para observar claramente los efectos.</p>
+  </header>
+
+  <main>
+    <!-- FLEX DIRECTION -->
+    <section class="demo">
+      <h2>flex-direction</h2>
+      <div class="square row">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+      </div>
+      <div class="square row-reverse">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+      </div>
+      <div class="square column">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+      </div>
+      <div class="square column-reverse">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+      </div>
+    </section>
+
+    <!-- JUSTIFY-CONTENT -->
+    <section class="demo">
+      <h2>justify-content</h2>
+      <div class="square justify flex-start">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+      </div>
+      <div class="square justify flex-end">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+      </div>
+      <div class="square justify center">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+      </div>
+      <div class="square justify space-between">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+      </div>
+      <div class="square justify space-around">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+      </div>
+      <div class="square justify space-evenly">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+      </div>
+    </section>
+
+    <!-- ALIGN-ITEMS -->
+    <section class="demo">
+      <h2>align-items</h2>
+      <div class="square align-items stretch">
+        <div class="item">uno</div>
+        <div class="item">dos<br/>más alto</div>
+        <div class="item">tres</div>
+      </div>
+      <div class="square align-items flex-start">
+        <div class="item">uno</div>
+        <div class="item">dos<br/>más alto</div>
+        <div class="item">tres</div>
+      </div>
+      <div class="square align-items flex-end">
+        <div class="item">uno</div>
+        <div class="item">dos<br/>más alto</div>
+        <div class="item">tres</div>
+      </div>
+      <div class="square align-items center">
+        <div class="item">uno</div>
+        <div class="item">dos<br/>más alto</div>
+        <div class="item">tres</div>
+      </div>
+      <div class="square align-items baseline">
+        <div class="item">uno</div>
+        <div class="item bigger">dos<br/>texto grande</div>
+        <div class="item">tres</div>
+      </div>
+    </section>
+
+    <!-- ALIGN-CONTENT & FLEX-WRAP -->
+    <section class="demo">
+      <h2>align-content + flex-wrap</h2>
+      <div class="square wrap-container wrap" style="height:200px">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+      </div>
+      <div class="square wrap-container wrap space-between" style="height:200px">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+      </div>
+    </section>
+
+    <!-- FLEX-WRAP -->
+    <section class="demo">
+      <h2>flex-wrap</h2>
+      <div class="square nowrap">
+        <div class="item thin">A</div>
+        <div class="item thin">B</div>
+        <div class="item thin">C</div>
+        <div class="item thin">D</div>
+      </div>
+      <div class="square wrap">
+        <div class="item thin">A</div>
+        <div class="item thin">B</div>
+        <div class="item thin">C</div>
+        <div class="item thin">D</div>
+      </div>
+      <div class="square wrap-reverse">
+        <div class="item thin">A</div>
+        <div class="item thin">B</div>
+        <div class="item thin">C</div>
+        <div class="item thin">D</div>
+      </div>
+    </section>
+
+    <!-- ITEMS -->
+    <section class="demo">
+      <h2>Propiedades de los ítems</h2>
+      <div class="square demo-items">
+        <div class="item order-3">order:3</div>
+        <div class="item order-1">order:1</div>
+        <div class="item order-2">order:2</div>
+      </div>
+      <div class="square demo-items">
+        <div class="item">normal</div>
+        <div class="item align-self-start">align-self: flex-start</div>
+        <div class="item align-self-end">align-self: flex-end</div>
+      </div>
+      <div class="square demo-items">
+        <div class="item flex-1">flex: 1 1 0</div>
+        <div class="item flex-2">flex: 2 1 100px</div>
+        <div class="item flex-0">flex: 0 1 150px</div>
+      </div>
+      <div class="square demo-items">
+        <div class="item shrink-0">flex-shrink:0</div>
+        <div class="item shrink-1">flex-shrink:1</div>
+        <div class="item small-basis">flex-basis:50px</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Visualiza cada cuadrado para entender el comportamiento de Flexbox.</p>
+  </footer>
+
+</body>
+</html>
+
+
